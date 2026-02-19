@@ -1,0 +1,343 @@
+signals:
+  # === BUYER SIGNALS (18) ===
+
+  # --- Founder bottleneck / single point of failure ---
+  - id: "founder_bottleneck"
+    track: "buyer"
+    group: "bottleneck"
+    weight: 10
+    patterns:
+      - "everything runs through me"
+      - "can't delegate"
+      - "single point of failure"
+      - "if I got hit by a bus"
+      - "I AM the process"
+      - "can't take vacation"
+    negative_patterns:
+      - "student"
+      - "homework"
+      - "looking for advice on starting"
+
+  - id: "founder_burnout"
+    track: "buyer"
+    group: "bottleneck"
+    weight: 8
+    patterns:
+      - "working 80 hours"
+      - "haven't taken a day off"
+      - "business runs me"
+      - "golden cage"
+      - "burned out from my own company"
+
+  - id: "delegation_failure"
+    track: "buyer"
+    group: "bottleneck"
+    weight: 9
+    patterns:
+      - "tried to delegate and it fell apart"
+      - "hired a manager but still doing everything"
+      - "I explain the same thing every week"
+      - "micromanaging because I have to"
+
+  # --- Documentation graveyard / tribal knowledge ---
+  - id: "tribal_knowledge"
+    track: "buyer"
+    group: "documentation"
+    weight: 10
+    patterns:
+      - "processes are tribal"
+      - "no SOPs"
+      - "nothing is written down"
+      - "only I know how"
+      - "everything breaks when X is out"
+
+  - id: "doc_graveyard"
+    track: "buyer"
+    group: "documentation"
+    weight: 9
+    patterns:
+      - "docs are outdated"
+      - "wrote SOPs nobody reads"
+      - "Google Drive graveyard"
+      - "wiki nobody uses"
+      - "Confluence is a mess"
+
+  - id: "onboarding_black_hole"
+    track: "buyer"
+    group: "documentation"
+    weight: 8
+    patterns:
+      - "onboarding takes forever"
+      - "new hires keep asking the same questions"
+      - "takes 3 months to get someone productive"
+      - "no training materials"
+
+  # --- Process variance / quality ---
+  - id: "process_variance"
+    track: "buyer"
+    group: "quality"
+    weight: 7
+    patterns:
+      - "quality inconsistent"
+      - "depends who's working"
+      - "everyone does it differently"
+      - "no standard process"
+      - "rework"
+
+  - id: "coordination_tax"
+    track: "buyer"
+    group: "quality"
+    weight: 6
+    patterns:
+      - "meeting about a meeting"
+      - "Slack is our operating system"
+      - "nobody knows who owns what"
+      - "constant check-ins just to keep things moving"
+
+  - id: "churn_quality_crisis"
+    track: "buyer"
+    group: "quality"
+    weight: 8
+    patterns:
+      - "client churn spiking"
+      - "customer complaints about handoffs"
+      - "onboarding is chaos"
+      - "dropping balls"
+
+  # --- Tool transition ---
+  - id: "tool_transition"
+    track: "buyer"
+    group: "transition"
+    weight: 7
+    patterns:
+      - "moving off spreadsheets"
+      - "Notion isn't working"
+      - "Trainual didn't stick"
+      - "outgrew our wiki"
+      - "need something better than Google Docs"
+
+  - id: "frankenstein_systems"
+    track: "buyer"
+    group: "transition"
+    weight: 7
+    patterns:
+      - "spreadsheet hell"
+      - "nothing talks to anything"
+      - "copy-paste between 4 systems"
+      - "duct tape and prayer"
+
+  # --- Growth / scaling triggers ---
+  - id: "ops_hire"
+    track: "buyer"
+    group: "growth"
+    weight: 9
+    patterns:
+      - "hiring ops manager"
+      - "COO search"
+      - "looking for integrator"
+      - "first ops hire"
+      - "office manager needed"
+
+  - id: "growth_spike"
+    track: "buyer"
+    group: "growth"
+    weight: 7
+    patterns:
+      - "just hit 20 employees"
+      - "doubled revenue"
+      - "opened second location"
+      - "hiring 10 people this quarter"
+
+  - id: "scaling_wall"
+    track: "buyer"
+    group: "growth"
+    weight: 8
+    patterns:
+      - "can't take more clients"
+      - "quality drops every time we grow"
+      - "ops is the bottleneck to growth"
+      - "we need systems before we can scale"
+
+  - id: "new_leadership_onboard"
+    track: "buyer"
+    group: "growth"
+    weight: 8
+    patterns:
+      - "just hired first COO"
+      - "new ops manager starts Monday"
+      - "integrator starting next month"
+      - "how do I onboard my first ops hire"
+
+  # --- External pressure triggers ---
+  - id: "key_person_departure"
+    track: "buyer"
+    group: "external"
+    weight: 9
+    patterns:
+      - "VP of Ops leaving"
+      - "lost our operations person"
+      - "office manager quit"
+      - "COO transition"
+
+  - id: "acquisition_prep"
+    track: "buyer"
+    group: "external"
+    weight: 8
+    patterns:
+      - "preparing for due diligence"
+      - "exit planning"
+      - "M&A readiness"
+      - "documenting for buyers"
+
+  - id: "compliance_audit"
+    track: "buyer"
+    group: "external"
+    weight: 6
+    patterns:
+      - "ISO prep"
+      - "insurance audit"
+      - "SOC 2"
+      - "OSHA documentation"
+      - "failed an audit"
+
+  # --- Framework adoption ---
+  - id: "eos_adoption_buyer"
+    track: "buyer"
+    group: "framework"
+    weight: 7
+    patterns:
+      - "starting EOS"
+      - "running on EOS but docs are a mess"
+      - "L10 meetings but no process docs"
+      - "hired an implementer"
+      - "Traction book changed my life but now what"
+
+  # === PARTNER SIGNALS (12) ===
+
+  # --- Self-identification ---
+  - id: "eos_implementer_id"
+    track: "partner"
+    group: "self_id"
+    weight: 10
+    patterns:
+      - "EOS implementer"
+      - "certified EOS"
+      - "EOS worldwide"
+      - "professional EOS implementer"
+
+  - id: "fractional_coo_id"
+    track: "partner"
+    group: "self_id"
+    weight: 10
+    patterns:
+      - "fractional COO"
+      - "fractional integrator"
+      - "fractional operations"
+      - "part-time COO"
+
+  - id: "ops_consultant_id"
+    track: "partner"
+    group: "self_id"
+    weight: 9
+    patterns:
+      - "operations consultant"
+      - "business process consultant"
+      - "ops advisor"
+      - "process improvement consultant"
+
+  # --- Delivery signals ---
+  - id: "playbook_delivery"
+    track: "partner"
+    group: "delivery"
+    weight: 8
+    patterns:
+      - "playbooks"
+      - "SOP library"
+      - "operating system for clients"
+      - "built a process framework"
+      - "systems and processes for clients"
+
+  - id: "client_work_signal"
+    track: "partner"
+    group: "delivery"
+    weight: 7
+    patterns:
+      - "taking on clients"
+      - "case study"
+      - "client result"
+      - "implementation"
+      - "engagement"
+      - "rollout"
+
+  - id: "scaling_delivery"
+    track: "partner"
+    group: "delivery"
+    weight: 8
+    patterns:
+      - "hiring associate consultants"
+      - "scaling my practice"
+      - "need to standardize delivery"
+      - "onboarding new consultants"
+
+  # --- Partner pain ---
+  - id: "productizing_offer"
+    track: "partner"
+    group: "pain"
+    weight: 9
+    patterns:
+      - "productized"
+      - "packaging my offer"
+      - "retainer model"
+      - "recurring revenue from consulting"
+      - "stop trading time for money"
+
+  - id: "client_handoff_pain"
+    track: "partner"
+    group: "pain"
+    weight: 8
+    patterns:
+      - "client onboarding chaos"
+      - "nothing to leave behind"
+      - "docs rot after I leave"
+      - "clients backslide after engagement"
+
+  - id: "tool_seeking_partner"
+    track: "partner"
+    group: "pain"
+    weight: 9
+    patterns:
+      - "looking for a tool for clients"
+      - "need something to leave behind"
+      - "recommending Trainual but"
+      - "SweetProcess doesn't quite"
+      - "wish there was a tool that"
+
+  - id: "multi_client_chaos"
+    track: "partner"
+    group: "pain"
+    weight: 7
+    patterns:
+      - "different docs for every client"
+      - "reinventing the wheel each engagement"
+      - "no standard template across clients"
+
+  # --- Content / thought leadership ---
+  - id: "ops_thought_leader"
+    track: "partner"
+    group: "content"
+    weight: 5
+    patterns:
+      - "wrote about operations"
+      - "posted about business systems"
+      - "operations podcast"
+      - "speaking about EOS"
+
+  - id: "community_active"
+    track: "partner"
+    group: "content"
+    weight: 4
+    patterns:
+      - "EOS community"
+      - "ops meetup"
+      - "business systems group"
+      - "operations forum"

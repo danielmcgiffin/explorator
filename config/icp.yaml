@@ -1,0 +1,42 @@
+buyers:
+  employee_range: "5-200"
+  revenue_range: "$500K-$50M"
+  industries:
+    - "construction / trades / landscaping"
+    - "professional services / consulting / agencies"
+    - "healthcare practices"
+    - "manufacturing / distribution"
+    - "property management / real estate ops"
+  buyer_titles:
+    - "Owner / Founder / CEO"
+    - "COO / Integrator"
+    - "Ops Manager / Office Manager"
+  hard_exclude:
+    - "solopreneurs / freelancers (no team to delegate to)"
+    - ">500 employees"
+    - "government / K-12 / pure consumer"
+    - "competitors: Trainual, SweetProcess, Whale, Process Street"
+    - "students / job seekers"
+
+partners:
+  types:
+    - "EOS Implementer"
+    - "Fractional COO / Integrator"
+    - "Ops Consultant / Business Process Consultant"
+    - "Agency with ops delivery arm"
+    - "M&A advisor / due diligence consultant"
+  proof_of_work_patterns:
+    - "taking on clients"
+    - "case study / client result"
+    - "implementation / rollout / engagement"
+    - "playbook / SOP library / operating system"
+  their_pains:
+    - "client onboarding chaos across engagements"
+    - "hard to standardize delivery"
+    - "docs rot between engagements"
+    - "wants to productize their offer"
+    - "needs a tool to leave behind after engagement"
+  offer_fit:
+    - "sell Atlas-build as their delivery mechanism"
+    - "Quaestor license as recurring revenue for them"
+    - "white-label or partner-branded workspace"
